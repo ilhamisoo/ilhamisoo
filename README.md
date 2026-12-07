@@ -1,131 +1,121 @@
-&#x20;\<!-- PURPLE GAMING PROFILE | ILHAMISOO -->
+# 💜 ILHAMISOO | GAMING DEVELOPER
 
-\<div align="center">
+![Purple Banner](https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:4B0082,100:A855F7&height=230&section=header&text=ILHAMISOO&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=GAMER%20%7C%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=60&descSize=16)
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6A0DAD,100\:B266FF&height=220&section=header&text=ILHAMISOO&fontSize=70&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=GAMER%20%7C%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=55&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:12002F,50:6A0DAD,100\:B266FF\&height=220\&section=header\&text=ILHAMISOO\&fontSize=70\&fontColor=FFFFFF\&fontAlignY=35\&animation=fadeIn\&desc=GAMER%20%7C%20DEVELOPER%20%7C%20AI%20ENTHUSIAST\&descAlignY=55\&descSize=17)" width="100%"/>
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=B266FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;Computer+Vision+%26+AI+Developer;Turning+Ideas+Into+Code;Leveling+Up+Every+Day+%F0%9F%8E%AE](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=600\&size=20\&duration=3000\&pause=1000\&color=B266FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile;Computer+Vision+%26+AI+Developer;Turning+Ideas+Into+Code;Leveling+Up+Every+Day+%F0%9F%8E%AE)" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+world;Computer+Vision+%26+AI+Developer;Building+the+future+with+code;Keep+learning.+Keep+leveling+up.)
 
-\<br/>
+**PLAYER 01 — ILHAMISOO**
 
-\
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilhamisoo)
 
-
-\</div>
+</div>
 
 ---
 
 ## 👾 PLAYER PROFILE
 
 ```yaml
-Player: Ilhamisoo
+Name: Ilhamisoo
 Class: Developer
-Specialization: Computer Vision & Artificial Intelligence
-Status: Learning and Building
-Main_Weapon: Python
-Current_Mission: Building intelligent systems
-Motto: "Code. Play. Learn. Repeat."
+Specialty: Computer Vision & Artificial Intelligence
+Main Language: Python
+Status: Always Learning
+Mission: Turning Ideas Into Reality
+Motto: Code. Play. Repeat.
 ```
 
-- 🔮 Exploring the world of Artificial Intelligence.
-- 👁️ Interested in Computer Vision and Deep Learning.
-- 🐍 Building projects with Python.
-- 🎯 Always learning new technologies.
-- 🎮 Gaming enthusiast with a developer mindset.
+- 🎮 Gaming enthusiast
+- 💻 Informatics student
+- 👁️ Exploring Computer Vision
+- 🤖 Interested in Artificial Intelligence
+- ⚡ Building something awesome every day
 
----
+## ⚔️ TECH ARSENAL
 
-## ⚡ TECH ARSENAL
+<div align="center">
 
-\<div align="center">
+**PROGRAMMING LANGUAGES**
 
-### Programming Languages
+![Skills](https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript&theme=dark)
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript&theme=dark](https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript\&theme=dark)" />
+**AI & COMPUTER VISION**
 
-### AI / Machine Learning
+![AI](https://skillicons.dev/icons?i=opencv,pytorch,tensorflow&theme=dark)
 
-\<img src="[https://skillicons.dev/icons?i=opencv,pytorch,tensorflow&theme=dark](https://skillicons.dev/icons?i=opencv,pytorch,tensorflow\&theme=dark)" />
+**DEVELOPER TOOLS**
 
-### Tools & Environment
+![Tools](https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark)
 
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github,linux,anaconda&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,linux,anaconda\&theme=dark)" />
-
-\</div>
+</div>
 
 ---
 
 ## 📊 PLAYER STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ilhamisoo&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=12002F&title_color=B266FF&icon_color=BA55D3&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=ilhamisoo\&show_icons=true\&theme=midnight-purple\&hide_border=true\&bg_color=12002F\&title_color=B266FF\&icon_color=BA55D3\&text_color=FFFFFF)" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ilhamisoo&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0221&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamisoo&layout=compact&theme=midnight-purple&hide_border=true&bg_color=12002F&title_color=B266FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamisoo\&layout=compact\&theme=midnight-purple\&hide_border=true\&bg_color=12002F\&title_color=B266FF\&text_color=FFFFFF)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamisoo&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0221&title_color=C084FC&text_color=E9D5FF)
 
-\<br/>
+![GitHub Streak](https://streak-stats.demolab.com?user=ilhamisoo&theme=midnight-purple&hide_border=true&background=0D0221&ring=A855F7&fire=C084FC&currStreakLabel=C084FC)
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=ilhamisoo&theme=midnight-purple&hide_border=true&background=12002F&ring=B266FF&fire=BA55D3&currStreakLabel=B266FF](https://streak-stats.demolab.com?user=ilhamisoo\&theme=midnight-purple\&hide_border=true\&background=12002F\&ring=B266FF\&fire=BA55D3\&currStreakLabel=B266FF)" />
-
-\</div>
+</div>
 
 ---
 
-## 🏆 ACHIEVEMENTS
+## 🏆 ACHIEVEMENTS UNLOCKED
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=ilhamisoo&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=ilhamisoo\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" width="100%"/>
+![Trophies](https://github-profile-trophy.vercel.app/?username=ilhamisoo&theme=discord&no-frame=true&no-bg=true&column=6&margin-w=10)
 
-\</div>
+</div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 MY PROJECTS
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/ilhamisoo?tab=repositories](https://github.com/ilhamisoo?tab=repositories)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ilhamisoo&repo=REPLACE_WITH_REPO_NAME&theme=midnight-purple&hide_border=true&bg_color=12002F](https://github-readme-stats.vercel.app/api/pin/?username=ilhamisoo\&repo=REPLACE_WITH_REPO_NAME\&theme=midnight-purple\&hide_border=true\&bg_color=12002F)" /> \</a>
+Explore my latest experiments, coding adventures, and development projects.
 
-**Explore my repositories:**
+[![Repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-9333EA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilhamisoo?tab=repositories)
 
-
-
-\</div>
+</div>
 
 ---
 
 ## 🐍 CONTRIBUTION SNAKE
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/ilhamisoo/ilhamisoo/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ilhamisoo/ilhamisoo/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake"/>
+![Snake Animation](https://raw.githubusercontent.com/ilhamisoo/ilhamisoo/output/github-contribution-grid-snake-dark.svg)
 
-\</div>
-
----
-
-## 🌐 CONNECT WITH ME
-
-\<div align="center">
-
-\<a href="[https://github.com/ilhamisoo](https://github.com/ilhamisoo)"> \<img src="[https://img.shields.io/badge/GitHub-12002F?style=for-the-badge&logo=github&logoColor=B266FF](https://img.shields.io/badge/GitHub-12002F?style=for-the-badge\&logo=github\&logoColor=B266FF)"/> \</a>
-
-\<!-- Add your other social media links here -->
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## 🌌 CONNECT WITH ME
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6A0DAD,100\:B266FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:12002F,50:6A0DAD,100\:B266FF\&height=120\&section=footer)"/>
+<div align="center">
 
-### 「 GAME OVER? NEVER. JUST LEVEL UP. 」
+[![GitHub](https://img.shields.io/badge/GitHub-ILHAMISOO-181717?style=for-the-badge&logo=github)](https://github.com/ilhamisoo)
 
-\<img src="[https://img.shields.io/badge/POWERED_BY-CURIOSITY-B266FF?style=flat-square](https://img.shields.io/badge/POWERED_BY-CURIOSITY-B266FF?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/BUILT_WITH-CODE-8A2BE2?style=flat-square](https://img.shields.io/badge/BUILT_WITH-CODE-8A2BE2?style=flat-square)"/>
+</div>
 
-**Thanks for visiting my profile! 💜**
+---
 
-\</div>
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:A855F7&height=120&section=footer)
+
+### 💜 GAME OVER? NEVER. JUST LEVEL UP.
+
+`POWERED BY CURIOSITY` · `BUILT WITH CODE`
+
+**Thanks for visiting my profile!**
+
+</div>
